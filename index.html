@@ -600,10 +600,10 @@
   t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);});
   n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');t.setAttribute('aria-expanded','false');}});
   window.addEventListener('scroll',function(){h.classList.toggle('scrolled',window.scrollY>10);},{passive:true});
-  var d=new Date(), f=function(x){return x.toISOString().slice(0,10);};
+  var d=new Date(), f=function(x){return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');};
   var a=document.getElementById('arr'), b=document.getElementById('dep');
   var t2=new Date(d.getTime()+864e5); a.value=f(d); b.value=f(t2); a.min=f(d); b.min=f(t2);
 })();
-<\/script>
+</script>
 </body>
 </html>
